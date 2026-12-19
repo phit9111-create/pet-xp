@@ -51,3 +51,16 @@ Chạy `release.py` (đóng zip app, kiểm manifest, tính hash, ghi
 
 Không commit token/mật khẩu vào repo. Bật xác thực hai lớp cho tài
 khoản GitHub và lưu mã khôi phục nơi an toàn.
+
+## Trang tải GitHub Pages (19/12/2026)
+
+Trang tải chính: https://phit9111-create.github.io/pet-xp/
+(`index.html` + `assets/` ảnh WebP tách riêng, tải lười; nút tải app
+trỏ zip cùng thư mục trên Pages, gói pet/module link Releases).
+Trang muse.ai cũ không dùng làm trang tải chính vì nút tải trong
+khung nhúng phải F5/Enter mới tải.
+
+Quy trình mỗi bản mới: đóng zip → tạo Release app → kiểm link/hash
+công khai → cập nhật `index.html`/`assets` nếu giao diện đổi →
+push `version.json` sau cùng. Zip app trên nhánh main chỉ xóa sau khi
+nút tải và `version.json` đã trỏ Releases một thời gian.
