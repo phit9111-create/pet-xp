@@ -1,0 +1,9 @@
+*.zip
+*.exe
+dist/
+build/
+.env
+data/
+*.log
+backup-manifest.json
+secret-scan-report.json
