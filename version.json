@@ -1,24 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.43",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.43/pet-xp-v0.10.43-gon.zip",
-  "sha256": "e855785d0a67b1d0a311a9e873597ebfa5e2f13643fce8732f785711c64aa646",
-  "size": 22836253,
+  "version": "0.10.44",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.44/pet-xp-v0.10.44-gon.zip",
+  "sha256": "178d9a7e3885b4fe3ed59b0db3da996b9f70ac736571b124a4080bcc6da5c480",
+  "size": 22836710,
   "notes": [
-    "Thêm chọn ngôn ngữ English / Tiếng Việt / 中文 trong Cài đặt, mặc định tiếng Anh",
-    "Câu thoại và giọng nói của pet giữ nguyên tiếng Việt"
+    "Cửa sổ console tự đóng sau khi cập nhật"
   ],
   "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM",
   "apps": {
     "windows": {
-      "version": "0.10.43",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.43/pet-xp-v0.10.43-gon.zip",
-      "sha256": "e855785d0a67b1d0a311a9e873597ebfa5e2f13643fce8732f785711c64aa646",
-      "size": 22836253,
+      "version": "0.10.44",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.44/pet-xp-v0.10.44-gon.zip",
+      "sha256": "178d9a7e3885b4fe3ed59b0db3da996b9f70ac736571b124a4080bcc6da5c480",
+      "size": 22836710,
       "notes": [
-        "Thêm chọn ngôn ngữ English / Tiếng Việt / 中文 trong Cài đặt, mặc định tiếng Anh",
-        "Câu thoại và giọng nói của pet giữ nguyên tiếng Việt"
+        "Cửa sổ console tự đóng sau khi cập nhật"
       ],
       "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM"
     }
