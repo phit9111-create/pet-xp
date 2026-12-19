@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.44",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.44/pet-xp-v0.10.44-gon.zip",
-  "sha256": "178d9a7e3885b4fe3ed59b0db3da996b9f70ac736571b124a4080bcc6da5c480",
-  "size": 22836710,
+  "version": "0.10.45",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.45/pet-xp-v0.10.45-gon.zip",
+  "sha256": "9d3196e1fb4eccb099630477d881d2c4543bceb79c0d8212d8bd6ebb62f2ae35",
+  "size": 22837390,
   "notes": [
-    "Cửa sổ console tự đóng sau khi cập nhật"
+    "Kiểm tra cửa sổ cập nhật tự đóng, không còn cửa sổ đen ở lại"
   ],
   "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM",
   "apps": {
     "windows": {
-      "version": "0.10.44",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.44/pet-xp-v0.10.44-gon.zip",
-      "sha256": "178d9a7e3885b4fe3ed59b0db3da996b9f70ac736571b124a4080bcc6da5c480",
-      "size": 22836710,
+      "version": "0.10.45",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.45/pet-xp-v0.10.45-gon.zip",
+      "sha256": "9d3196e1fb4eccb099630477d881d2c4543bceb79c0d8212d8bd6ebb62f2ae35",
+      "size": 22837390,
       "notes": [
-        "Cửa sổ console tự đóng sau khi cập nhật"
+        "Kiểm tra cửa sổ cập nhật tự đóng, không còn cửa sổ đen ở lại"
       ],
       "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM"
     }
@@ -29,7 +29,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/mouse-pudding-pet.zip",
       "sha256": "6f91a7003cb7cc928fbddacc0fffd1abf81493b661f09f084b8af4875892032c",
       "size": 15110030,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": "Bản sửa nhón chân nghe ngóng 19/12"
     },
     {
@@ -39,7 +39,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/buffalo-milk-pet.zip",
       "sha256": "054ac15a72078045fb529ebdd87843d030b60222cbc387e791842b521c183382",
       "size": 16510935,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": "Bản sửa tư thế ngủ 17/12"
     },
     {
@@ -49,7 +49,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/tiger-muop-pet.zip",
       "sha256": "c056c2b185c99ad9f3f9168efc4fc0b13337244679151663bc02158f9c4e57aa",
       "size": 15956361,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": ""
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/cat-lavender-pet.zip",
       "sha256": "14214cae844389bdf17fb7be966adb3f470bf5eb19fbdf628af75125517d758f",
       "size": 14079582,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": ""
     },
     {
@@ -69,7 +69,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/dragon-ngoc-pet.zip",
       "sha256": "f60ef0a94287f35d7e3524c34d1e327636b922919ec375387a973ddcb036ec2e",
       "size": 14683540,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": ""
     },
     {
@@ -79,7 +79,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/snake-matcha-pet.zip",
       "sha256": "b9a32e16974e20aa1c5c29b47a4ec10610f3924edfc7174687408eb8f18eb43e",
       "size": 15575799,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": ""
     },
     {
@@ -89,7 +89,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/zebra-stripes-pet.zip",
       "sha256": "d32b8adc76c78470381adb186d361f14949ced086c1b9ccd9f3972a212d50da5",
       "size": 16850798,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": ""
     },
     {
@@ -99,7 +99,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/goat-may-pet.zip",
       "sha256": "790f45cfc1802661c42321e300e35e077179b6cc9d031808a8f6f5a13bb070f8",
       "size": 14923466,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": ""
     },
     {
@@ -109,7 +109,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/monkey-chuoi-pet.zip",
       "sha256": "bd8d2bc9748b8443bf1d4b79c5b5deb49b76e82f5db48b4aac8ec2ef844b9a61",
       "size": 15290874,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": "Bản sửa tư thế ngủ 17/12"
     },
     {
@@ -119,7 +119,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/chicken-com-pet.zip",
       "sha256": "4cc3921bd51d60b995d02c0ab9cc435741c118fc3c836c34a06a6fde6fb902dd",
       "size": 15238329,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": "Bản sửa tư thế ngủ 17/12"
     },
     {
@@ -129,7 +129,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/dog-caramel-pet.zip",
       "sha256": "17f1430b1c0624418ce998fa307f3a2f2a305c8b988de5bf2cce66729557680f",
       "size": 15626325,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": ""
     },
     {
@@ -139,7 +139,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/pets/pig-bong-pet.zip",
       "sha256": "4c02765e12c80b8d2bf0e9cfe0ac24dc7be5a69c6e89e7d2cdce130aafe4f389",
       "size": 15122098,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": ""
     }
   ],
@@ -151,7 +151,7 @@
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/modules/christmas-tree-module.zip",
       "sha256": "4a3c05837b389f7825d52ea61282a44b386c7663e56e497c44719b59e0e56cc5",
       "size": 6163075,
-      "requires_app": "0.10.40",
+      "requires_app": "0.10.45",
       "notes": "Cây thông Noel 1.5.0, hộp quà mỗi giờ đêm 24/12"
     }
   ]
