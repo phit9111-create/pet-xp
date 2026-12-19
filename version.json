@@ -1,26 +1,24 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.40",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.40/pet-xp-v0.10.40-gon.zip",
-  "sha256": "66c0ca5f0a6e9821e18044158331f4fd7f7bf8ad8c5d55e8da4bbc7345009129",
-  "size": 22818795,
+  "version": "0.10.41",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.41/pet-xp-v0.10.41-gon.zip",
+  "sha256": "3e575fded8297f572c632bddd0345bba1c446c9ce52ce56f06ffdb715a503ba8",
+  "size": 22819047,
   "notes": [
-    "Kiểm tra cập nhật báo thêm bản mới của gói pet/module đã cài",
-    "Gói pet/module có số version riêng, menu Đổi pet hiện version",
-    "Add gói đè giữ 1 bản sao lưu, tự dọn file cập nhật cũ"
+    "Sửa lỗi trình cập nhật treo ở cửa sổ đen khi chờ app thoát",
+    "Updater chờ tối đa 30 giây, ghi nhật ký data/update.log, cửa sổ thu nhỏ"
   ],
   "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM",
   "apps": {
     "windows": {
-      "version": "0.10.40",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.40/pet-xp-v0.10.40-gon.zip",
-      "sha256": "66c0ca5f0a6e9821e18044158331f4fd7f7bf8ad8c5d55e8da4bbc7345009129",
-      "size": 22818795,
+      "version": "0.10.41",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.41/pet-xp-v0.10.41-gon.zip",
+      "sha256": "3e575fded8297f572c632bddd0345bba1c446c9ce52ce56f06ffdb715a503ba8",
+      "size": 22819047,
       "notes": [
-        "Kiểm tra cập nhật báo thêm bản mới của gói pet/module đã cài",
-        "Gói pet/module có số version riêng, menu Đổi pet hiện version",
-        "Add gói đè giữ 1 bản sao lưu, tự dọn file cập nhật cũ"
+        "Sửa lỗi trình cập nhật treo ở cửa sổ đen khi chờ app thoát",
+        "Updater chờ tối đa 30 giây, ghi nhật ký data/update.log, cửa sổ thu nhỏ"
       ],
       "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM"
     }
