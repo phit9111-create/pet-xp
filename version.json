@@ -1,24 +1,24 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.41",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.41/pet-xp-v0.10.41-gon.zip",
-  "sha256": "3e575fded8297f572c632bddd0345bba1c446c9ce52ce56f06ffdb715a503ba8",
-  "size": 22819047,
+  "version": "0.10.43",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.43/pet-xp-v0.10.43-gon.zip",
+  "sha256": "e855785d0a67b1d0a311a9e873597ebfa5e2f13643fce8732f785711c64aa646",
+  "size": 22836253,
   "notes": [
-    "Sửa lỗi trình cập nhật treo ở cửa sổ đen khi chờ app thoát",
-    "Updater chờ tối đa 30 giây, ghi nhật ký data/update.log, cửa sổ thu nhỏ"
+    "Thêm chọn ngôn ngữ English / Tiếng Việt / 中文 trong Cài đặt, mặc định tiếng Anh",
+    "Câu thoại và giọng nói của pet giữ nguyên tiếng Việt"
   ],
   "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM",
   "apps": {
     "windows": {
-      "version": "0.10.41",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.41/pet-xp-v0.10.41-gon.zip",
-      "sha256": "3e575fded8297f572c632bddd0345bba1c446c9ce52ce56f06ffdb715a503ba8",
-      "size": 22819047,
+      "version": "0.10.43",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.43/pet-xp-v0.10.43-gon.zip",
+      "sha256": "e855785d0a67b1d0a311a9e873597ebfa5e2f13643fce8732f785711c64aa646",
+      "size": 22836253,
       "notes": [
-        "Sửa lỗi trình cập nhật treo ở cửa sổ đen khi chờ app thoát",
-        "Updater chờ tối đa 30 giây, ghi nhật ký data/update.log, cửa sổ thu nhỏ"
+        "Thêm chọn ngôn ngữ English / Tiếng Việt / 中文 trong Cài đặt, mặc định tiếng Anh",
+        "Câu thoại và giọng nói của pet giữ nguyên tiếng Việt"
       ],
       "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM"
     }
