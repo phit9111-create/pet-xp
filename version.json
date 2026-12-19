@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.45",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.45/pet-xp-v0.10.45-gon.zip",
-  "sha256": "9d3196e1fb4eccb099630477d881d2c4543bceb79c0d8212d8bd6ebb62f2ae35",
-  "size": 22837390,
+  "version": "0.10.46",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.46/pet-xp-v0.10.46-gon.zip",
+  "sha256": "de24502513613b4466da0f6b60029df63ab25c9fa2c0b37382d496e717bab784",
+  "size": 22838344,
   "notes": [
-    "Kiểm tra cửa sổ cập nhật tự đóng, không còn cửa sổ đen ở lại"
+    "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
   "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM",
   "apps": {
     "windows": {
-      "version": "0.10.45",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.45/pet-xp-v0.10.45-gon.zip",
-      "sha256": "9d3196e1fb4eccb099630477d881d2c4543bceb79c0d8212d8bd6ebb62f2ae35",
-      "size": 22837390,
+      "version": "0.10.46",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.46/pet-xp-v0.10.46-gon.zip",
+      "sha256": "de24502513613b4466da0f6b60029df63ab25c9fa2c0b37382d496e717bab784",
+      "size": 22838344,
       "notes": [
-        "Kiểm tra cửa sổ cập nhật tự đóng, không còn cửa sổ đen ở lại"
+        "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
       ],
       "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM"
     }
