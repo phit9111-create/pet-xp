@@ -1,0 +1,53 @@
+name: Check links
+
+on:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+
+jobs:
+  check-links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check URLs in version.json
+        run: |
+          python3 - <<'PY'
+          import json, sys, urllib.request, urllib.error
+          data = json.load(open("version.json", encoding="utf-8"))
+          urls = []
+          def collect(value):
+              if isinstance(value, dict):
+                  for key, item in value.items():
+                      if key == "url" and isinstance(item, str): urls.append(item)
+                      else: collect(item)
+              elif isinstance(value, list):
+                  for item in value: collect(item)
+              elif isinstance(value, str) and value.startswith(("http://", "https://")):
+                  urls.append(value)
+          collect(data)
+          urls = sorted(set(urls))
+          print(f"Found {len(urls)} URL(s)")
+          failed = []
+          for url in urls:
+              status = None
+              for method in ("HEAD", "GET"):
+                  try:
+                      request = urllib.request.Request(url, method=method, headers={"User-Agent": "pet-xp-link-check"})
+                      with urllib.request.urlopen(request, timeout=30) as response: status = response.status
+                      break
+                  except urllib.error.HTTPError as error:
+                      status = error.code
+                      if method == "GET": break
+                  except Exception as error:
+                      print(f"ERROR {url}: {error}")
+                      status = None
+                      if method == "GET": break
+              print(f"{status} {url}")
+              if status != 200: failed.append(url)
+          if failed:
+              print(f"Failed: {len(failed)} URL(s) did not return 200")
+              sys.exit(1)
+          print("All URLs returned 200")
+          PY
+          
