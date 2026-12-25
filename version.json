@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.54",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.54/pet-xp-v0.10.54-gon.zip",
-  "sha256": "f6b5d2b4c0a93f4750da481bdb5b9a4c80f29631831c850783a17b38a9a6fee5",
-  "size": 24215718,
+  "version": "0.10.55",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.55/pet-xp-v0.10.55-gon.zip",
+  "sha256": "ba61c0ca38194d162074de0003583c29b53a88f770e995e069e2c320122ba774",
+  "size": 24217476,
   "notes": [
     "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.54",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.54/pet-xp-v0.10.54-gon.zip",
-      "sha256": "f6b5d2b4c0a93f4750da481bdb5b9a4c80f29631831c850783a17b38a9a6fee5",
-      "size": 24215718,
+      "version": "0.10.55",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.55/pet-xp-v0.10.55-gon.zip",
+      "sha256": "ba61c0ca38194d162074de0003583c29b53a88f770e995e069e2c320122ba774",
+      "size": 24217476,
       "notes": [
-        "Pink V3 Neon Graffiti"
+        "Popup chỉ một cửa sổ"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
