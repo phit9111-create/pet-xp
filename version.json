@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.49",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.49/pet-xp-v0.10.49-gon.zip",
-  "sha256": "699c5c5b4f2975ef5b2bee5538e6e0f62e1e3fab58ee5fe24e7a508da71d551c",
-  "size": 22857589,
+  "version": "0.10.50",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.50/pet-xp-v0.10.50-gon.zip",
+  "sha256": "dc1b747747c8d950fd9a6f4e3a899d78484952b32c35533d6942d6a000fb50a2",
+  "size": 23805312,
   "notes": [
     "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.49",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.49/pet-xp-v0.10.49-gon.zip",
-      "sha256": "699c5c5b4f2975ef5b2bee5538e6e0f62e1e3fab58ee5fe24e7a508da71d551c",
-      "size": 22857589,
+      "version": "0.10.50",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.50/pet-xp-v0.10.50-gon.zip",
+      "sha256": "dc1b747747c8d950fd9a6f4e3a899d78484952b32c35533d6942d6a000fb50a2",
+      "size": 23805312,
       "notes": [
-        "Widget hệ thống 11 giao diện, tự động theo mùa/thời tiết"
+        "Widget theme Dễ thương hồng dựng lại đẹp đúng mẫu GPT"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
