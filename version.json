@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.62",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.62/pet-xp-v0.10.62-gon.zip",
-  "sha256": "618cbec4de011c1b85f157ed7b87bb3b8625d3818db6ee726423e19dc9f20a89",
-  "size": 24301219,
+  "version": "0.10.63",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.63/pet-xp-v0.10.63-gon.zip",
+  "sha256": "7c86387649d6ad245dfbc794fb5047e054d2fc237213d54760d60c5cfda3685f",
+  "size": 24305973,
   "notes": [
     "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.62",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.62/pet-xp-v0.10.62-gon.zip",
-      "sha256": "618cbec4de011c1b85f157ed7b87bb3b8625d3818db6ee726423e19dc9f20a89",
-      "size": 24301219,
+      "version": "0.10.63",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.63/pet-xp-v0.10.63-gon.zip",
+      "sha256": "7c86387649d6ad245dfbc794fb5047e054d2fc237213d54760d60c5cfda3685f",
+      "size": 24305973,
       "notes": [
-        "Mùa thu lá vàng"
+        "Đêm Navy đủ 11 theme"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
