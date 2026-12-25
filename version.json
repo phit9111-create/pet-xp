@@ -1,24 +1,24 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.46",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.46/pet-xp-v0.10.46-gon.zip",
-  "sha256": "de24502513613b4466da0f6b60029df63ab25c9fa2c0b37382d496e717bab784",
-  "size": 22838344,
+  "version": "0.10.48",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.48/pet-xp-v0.10.48-gon.zip",
+  "sha256": "a90cbd426a46e3a503d06289977396bafb458ff141a9a94134e2b84a9b2bda84",
+  "size": 22854688,
   "notes": [
     "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
-  "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM",
+  "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.46",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.46/pet-xp-v0.10.46-gon.zip",
-      "sha256": "de24502513613b4466da0f6b60029df63ab25c9fa2c0b37382d496e717bab784",
-      "size": 22838344,
+      "version": "0.10.48",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.48/pet-xp-v0.10.48-gon.zip",
+      "sha256": "a90cbd426a46e3a503d06289977396bafb458ff141a9a94134e2b84a9b2bda84",
+      "size": 22854688,
       "notes": [
-        "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
+        "Thêm Widget hệ thống CPU/RAM/NET/DISK/PIN, đồng hồ, lịch âm dương, ghi chú nhắc việc, Google Calendar"
       ],
-      "page_url": "https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM"
+      "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
   },
   "pets": [
