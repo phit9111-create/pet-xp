@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.57",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.57/pet-xp-v0.10.57-gon.zip",
-  "sha256": "8f0dc663c359f68d32abf3fe88258dfe85b35354630ee8583e131d9dea8d8c4e",
-  "size": 24247136,
+  "version": "0.10.58",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.58/pet-xp-v0.10.58-gon.zip",
+  "sha256": "0ba2293111ed8129b21e381d802a10e1724dde1fd068f7f88e33ecf8f4ef94bd",
+  "size": 24256591,
   "notes": [
     "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.57",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.57/pet-xp-v0.10.57-gon.zip",
-      "sha256": "8f0dc663c359f68d32abf3fe88258dfe85b35354630ee8583e131d9dea8d8c4e",
-      "size": 24247136,
+      "version": "0.10.58",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.58/pet-xp-v0.10.58-gon.zip",
+      "sha256": "0ba2293111ed8129b21e381d802a10e1724dde1fd068f7f88e33ecf8f4ef94bd",
+      "size": 24256591,
       "notes": [
-        "Tuyết Noel"
+        "Tết"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
