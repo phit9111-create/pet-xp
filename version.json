@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.51",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.51/pet-xp-v0.10.51-gon.zip",
-  "sha256": "bebedd281be9b698e538901c87fa638fcd381728e50fc003ea0907960dde2631",
-  "size": 24640453,
+  "version": "0.10.52",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.52/pet-xp-v0.10.52-gon.zip",
+  "sha256": "bb242cf478318eda344d4aa909a476b5c5fe28332bb76deba7ea48bc808f43ec",
+  "size": 24635603,
   "notes": [
     "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.51",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.51/pet-xp-v0.10.51-gon.zip",
-      "sha256": "bebedd281be9b698e538901c87fa638fcd381728e50fc003ea0907960dde2631",
-      "size": 24640453,
+      "version": "0.10.52",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.52/pet-xp-v0.10.52-gon.zip",
+      "sha256": "bb242cf478318eda344d4aa909a476b5c5fe28332bb76deba7ea48bc808f43ec",
+      "size": 24635603,
       "notes": [
-        "Widget Dễ thương hồng gọn giãn chữ + Ngầu đen neon"
+        "Popup sát widget, bánh răng/X rõ, đồng hồ to, lịch tháng và menu đồng bộ theme"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
