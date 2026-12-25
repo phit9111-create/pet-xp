@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.50",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.50/pet-xp-v0.10.50-gon.zip",
-  "sha256": "dc1b747747c8d950fd9a6f4e3a899d78484952b32c35533d6942d6a000fb50a2",
-  "size": 23805312,
+  "version": "0.10.51",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.51/pet-xp-v0.10.51-gon.zip",
+  "sha256": "bebedd281be9b698e538901c87fa638fcd381728e50fc003ea0907960dde2631",
+  "size": 24640453,
   "notes": [
     "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.50",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.50/pet-xp-v0.10.50-gon.zip",
-      "sha256": "dc1b747747c8d950fd9a6f4e3a899d78484952b32c35533d6942d6a000fb50a2",
-      "size": 23805312,
+      "version": "0.10.51",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.51/pet-xp-v0.10.51-gon.zip",
+      "sha256": "bebedd281be9b698e538901c87fa638fcd381728e50fc003ea0907960dde2631",
+      "size": 24640453,
       "notes": [
-        "Widget theme Dễ thương hồng dựng lại đẹp đúng mẫu GPT"
+        "Widget Dễ thương hồng gọn giãn chữ + Ngầu đen neon"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
