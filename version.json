@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.52",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.52/pet-xp-v0.10.52-gon.zip",
-  "sha256": "bb242cf478318eda344d4aa909a476b5c5fe28332bb76deba7ea48bc808f43ec",
-  "size": 24635603,
+  "version": "0.10.53",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.53/pet-xp-v0.10.53-gon.zip",
+  "sha256": "928d9f0bc5037300da36f90b487351604aac7ad49fe9aabd824d90a252b7805f",
+  "size": 24126538,
   "notes": [
     "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.52",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.52/pet-xp-v0.10.52-gon.zip",
-      "sha256": "bb242cf478318eda344d4aa909a476b5c5fe28332bb76deba7ea48bc808f43ec",
-      "size": 24635603,
+      "version": "0.10.53",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.53/pet-xp-v0.10.53-gon.zip",
+      "sha256": "928d9f0bc5037300da36f90b487351604aac7ad49fe9aabd824d90a252b7805f",
+      "size": 24126538,
       "notes": [
-        "Popup sát widget, bánh răng/X rõ, đồng hồ to, lịch tháng và menu đồng bộ theme"
+        "Widget hồng khớp mẫu, lịch thời tiết hamster trái tim"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
