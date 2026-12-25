@@ -1,22 +1,22 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-19",
-  "version": "0.10.63",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.63/pet-xp-v0.10.63-gon.zip",
-  "sha256": "7c86387649d6ad245dfbc794fb5047e054d2fc237213d54760d60c5cfda3685f",
-  "size": 24305973,
+  "updated_at": "2026-12-25",
+  "version": "0.10.65",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.65/pet-xp-v0.10.65-gon.zip",
+  "sha256": "c31b4b8a43a0f0a79f6b29792ef0ba7f244b6871f0f1f546d6b4c8d0e83c1886",
+  "size": 24322620,
   "notes": [
-    "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
+    "Thêm/xóa nhiều widget trong Cài đặt, Google Calendar chỉ trong Cài đặt, chữ thời tiết/âm lịch to hơn"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.63",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.63/pet-xp-v0.10.63-gon.zip",
-      "sha256": "7c86387649d6ad245dfbc794fb5047e054d2fc237213d54760d60c5cfda3685f",
-      "size": 24305973,
+      "version": "0.10.65",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.65/pet-xp-v0.10.65-gon.zip",
+      "sha256": "c31b4b8a43a0f0a79f6b29792ef0ba7f244b6871f0f1f546d6b4c8d0e83c1886",
+      "size": 24322620,
       "notes": [
-        "Đêm Navy đủ 11 theme"
+        "Thêm/xóa nhiều widget trong Cài đặt, Google Calendar chỉ trong Cài đặt, chữ thời tiết/âm lịch to hơn"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
