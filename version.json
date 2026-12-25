@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-25",
-  "version": "0.10.66",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.66/pet-xp-v0.10.66-gon.zip",
-  "sha256": "d47ffe2adbec673e62df7a42a7a159d37e1ad2c7696fb3fb54261579756da87f",
-  "size": 24323938,
+  "version": "0.10.67",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.67/pet-xp-v0.10.67-gon.zip",
+  "sha256": "083c8bc3c3102ffe66b3a581d6e9ed134b0ae1e7a66cdfb4ba8c400c65a096b7",
+  "size": 24324363,
   "notes": [
-    "Khung chat và bong bóng thoại đồng bộ 11 theme widget, đổi theme áp ngay, giữ nháp"
+    "Dropdown theme đồng bộ Quản lý widget; xóa widget không xác nhận, theme mất khỏi dropdown"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.66",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.66/pet-xp-v0.10.66-gon.zip",
-      "sha256": "d47ffe2adbec673e62df7a42a7a159d37e1ad2c7696fb3fb54261579756da87f",
-      "size": 24323938,
+      "version": "0.10.67",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.67/pet-xp-v0.10.67-gon.zip",
+      "sha256": "083c8bc3c3102ffe66b3a581d6e9ed134b0ae1e7a66cdfb4ba8c400c65a096b7",
+      "size": 24324363,
       "notes": [
-        "Khung chat và bong bóng thoại đồng bộ 11 theme widget, đổi theme áp ngay, giữ nháp"
+        "Dropdown theme đồng bộ Quản lý widget; xóa widget không xác nhận, theme mất khỏi dropdown"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
