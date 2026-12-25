@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-19",
-  "version": "0.10.61",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.61/pet-xp-v0.10.61-gon.zip",
-  "sha256": "c6f3989d6b8607df66ba3a65dbcd2919d6c506295cd5b665e6b87b12c58f4bee",
-  "size": 24332816,
+  "version": "0.10.62",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.62/pet-xp-v0.10.62-gon.zip",
+  "sha256": "618cbec4de011c1b85f157ed7b87bb3b8625d3818db6ee726423e19dc9f20a89",
+  "size": 24301219,
   "notes": [
     "Cập nhật chạy ẩn hoàn toàn bằng pythonw, không còn cửa sổ đen findstr"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.61",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.61/pet-xp-v0.10.61-gon.zip",
-      "sha256": "c6f3989d6b8607df66ba3a65dbcd2919d6c506295cd5b665e6b87b12c58f4bee",
-      "size": 24332816,
+      "version": "0.10.62",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.62/pet-xp-v0.10.62-gon.zip",
+      "sha256": "618cbec4de011c1b85f157ed7b87bb3b8625d3818db6ee726423e19dc9f20a89",
+      "size": 24301219,
       "notes": [
-        "Mùa hè biển"
+        "Mùa thu lá vàng"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
