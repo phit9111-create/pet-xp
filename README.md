@@ -2,7 +2,7 @@
 
 Repo này chứa file cập nhật cho Pet XP (app Windows, phi thương mại):
 `version.json` phục vụ qua GitHub Pages, file zip nằm ở Releases.
-Trang tải: https://muse.ai/s/gia-dinh-pet-xp-12-con-giap-eq6xx8xxpcqi0/Z6iMZ_dR06sdvfiQgqWh2Bh3Z81MQppFd8nLqpdKQzM
+Trang tải: https://phit9111-create.github.io/pet-xp/
 
 ## Quy ước tag và tên file
 
