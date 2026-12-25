@@ -1,22 +1,22 @@
 {
   "schema": 2,
   "updated_at": "2026-12-25",
-  "version": "0.10.65",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.65/pet-xp-v0.10.65-gon.zip",
-  "sha256": "c31b4b8a43a0f0a79f6b29792ef0ba7f244b6871f0f1f546d6b4c8d0e83c1886",
-  "size": 24322620,
+  "version": "0.10.66",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.66/pet-xp-v0.10.66-gon.zip",
+  "sha256": "d47ffe2adbec673e62df7a42a7a159d37e1ad2c7696fb3fb54261579756da87f",
+  "size": 24323938,
   "notes": [
-    "Thêm/xóa nhiều widget trong Cài đặt, Google Calendar chỉ trong Cài đặt, chữ thời tiết/âm lịch to hơn"
+    "Khung chat và bong bóng thoại đồng bộ 11 theme widget, đổi theme áp ngay, giữ nháp"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.65",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.65/pet-xp-v0.10.65-gon.zip",
-      "sha256": "c31b4b8a43a0f0a79f6b29792ef0ba7f244b6871f0f1f546d6b4c8d0e83c1886",
-      "size": 24322620,
+      "version": "0.10.66",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.66/pet-xp-v0.10.66-gon.zip",
+      "sha256": "d47ffe2adbec673e62df7a42a7a159d37e1ad2c7696fb3fb54261579756da87f",
+      "size": 24323938,
       "notes": [
-        "Thêm/xóa nhiều widget trong Cài đặt, Google Calendar chỉ trong Cài đặt, chữ thời tiết/âm lịch to hơn"
+        "Khung chat và bong bóng thoại đồng bộ 11 theme widget, đổi theme áp ngay, giữ nháp"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
