@@ -1,30 +1,24 @@
 {
   "schema": 2,
   "updated_at": "2026-12-31",
-  "version": "0.10.76",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.76/pet-xp-v0.10.76-gon.zip",
-  "sha256": "dbe7942b18e74552c20594534aab686abfb61f3e9c09427d2bf3b3883d944fdb",
-  "size": 23705350,
-  "notes": [
-    "Widget Dê Tết 2027 Đinh Mùi: dê con áo dài ôm lì xì, mai–đào, đèn lồng, đỏ sơn mài–vàng; module zip riêng, Tự động ưu tiên dịp Tết Đinh Mùi",
-    "Tay kéo resize widget gọn tinh tế: chỉ 3 vạch nhỏ mờ ở góc, không viên to che widget; vùng kéo vẫn rộng dễ bắt",
-    "Nút Lưu cài đặt widget rõ ràng: bấm là áp và lưu mọi thay đổi, kèm dấu Đã lưu",
-    "Khôi phục tay kéo góc dưới-phải widget: rõ, dễ kéo, phóng to/thu nhỏ mọi theme kể cả khi ghim",
-    "Sửa font tiếng Việt widget hồng: đóng gói Baloo 2 đủ dấu thay Comic Sans MS, hết ô vuông ở lịch/âm lịch/Nhắc việc, rà đủ 11 theme"
-  ],
+  "version": "0.10.79",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.79/pet-xp-v0.10.79-gon.zip",
+  "sha256": "9b0384e58bd02df7d1ca2961424dbb3e21469433b8b752e74c35c3420c1d5c03",
+  "size": 24704753,
+  "notes": "Khôi phục đúng 4 ảnh khung thoại lung linh gốc Noel/Pha lê/Hoàng gia/Sakura.",
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.76",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.76/pet-xp-v0.10.76-gon.zip",
-      "sha256": "dbe7942b18e74552c20594534aab686abfb61f3e9c09427d2bf3b3883d944fdb",
-      "size": 23705350,
+      "version": "0.10.78",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.78/pet-xp-v0.10.78-gon.zip",
+      "sha256": "2bff20235fe3acbfdb7c6f47f7dc91333b5a9f88b2248ed940cb6622febfc92b",
+      "size": 23712448,
       "notes": [
-        "Widget Dê Tết 2027 Đinh Mùi: dê con áo dài ôm lì xì, mai–đào, đèn lồng, đỏ sơn mài–vàng; module zip riêng, Tự động ưu tiên dịp Tết Đinh Mùi",
-        "Tay kéo resize widget gọn tinh tế: chỉ 3 vạch nhỏ mờ ở góc, không viên to che widget; vùng kéo vẫn rộng dễ bắt",
-        "Nút Lưu cài đặt widget rõ ràng: bấm là áp và lưu mọi thay đổi, kèm dấu Đã lưu",
-        "Khôi phục tay kéo góc dưới-phải widget: rõ, dễ kéo, phóng to/thu nhỏ mọi theme kể cả khi ghim",
-        "Sửa font tiếng Việt widget hồng: đóng gói Baloo 2 đủ dấu thay Comic Sans MS, hết ô vuông ở lịch/âm lịch/Nhắc việc, rà đủ 11 theme"
+        "Khung thoại lung linh: Noel lấp lánh, Pha lê cực quang, Hoàng gia vàng, Sakura mộng mơ, Cầu vồng kẹo, Biển ngọc trai, Vũ trụ ngân hà, Tết mai đào vàng",
+        "Mai Đào Khai Xuân: bấm cây mai–đào 10 lần tưới/canh nụ nở dần, đèn lồng, lì xì, cánh hoa, điểm xuân, pháo hoa giao thừa nhẹ; đếm ngược, lì xì mùng 1–3",
+        "Khung thoại gọn hai cột không thanh cuộn, khôi phục mẫu Đám mây/Bo tròn/Kẹo ngọt/Cổ điển XP, chọn mẫu nào lưu mẫu đó",
+        "Khung thoại gọn hai cột không thanh cuộn, preview lớn; khôi phục Đám mây, Bo tròn ấm áp, Kẹo ngọt hồng, Cổ điển XP, chọn mẫu nào lưu mẫu đó",
+        "Widget Dê Tết 2027 Đinh Mùi: dê con áo dài ôm lì xì, mai–đào, đèn lồng, đỏ sơn mài–vàng; module zip riêng, Tự động ưu tiên dịp Tết Đinh Mùi"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
@@ -165,22 +159,22 @@
     {
       "id": "tet-mai-tree",
       "name": "Mai – Đào Tết",
-      "version": 4,
+      "version": 5,
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/modules/tet-mai-module.zip",
-      "sha256": "756cd7172a9b0cdf009eb8a37d8f554f3e72286d1aa2a0caaf6f318c31827ff5",
-      "size": 5347136,
-      "requires_app": "0.10.70",
-      "notes": "Mai – Đào Tết 4.0.0, đổi cây mai riêng thành mai vàng + đào hồng, đếm ngược giao thừa, lì xì mùng 1–3"
+      "sha256": "d73c9a73f3e1fddbbd990e5e2e77443a43f07a5a9651b84113aff9c28ba62671",
+      "size": 5347149,
+      "requires_app": "0.10.77",
+      "notes": "Mai – Đào Tết 5.0.0, sự kiện Mai Đào Khai Xuân 10 click, đếm ngược giao thừa, lì xì mùng 1–3"
     },
     {
       "id": "tet-mai-dao",
       "name": "Mai – Đào Tết",
-      "version": 3,
+      "version": 4,
       "url": "https://github.com/phit9111-create/pet-xp/releases/download/modules/tet-mai-dao-module.zip",
-      "sha256": "c70de1217fd655877160f541595c8dc87dcac95d6848348485c4a8dd052c7cd5",
-      "size": 5453954,
-      "requires_app": "0.10.70",
-      "notes": "Mai – Đào Tết 3.0.0, thiệp Tết hiện đại đỏ–vàng pháo hoa mai đào, đếm ngược giao thừa, lì xì mùng 1–3"
+      "sha256": "4b92d948dcff392b4f9133d374b9bf4c68f4e62b07f67b80ff5afda1312eeb7d",
+      "size": 5453967,
+      "requires_app": "0.10.77",
+      "notes": "Mai – Đào Tết 4.0.0, sự kiện Mai Đào Khai Xuân 10 click, đếm ngược giao thừa, lì xì mùng 1–3"
     }
   ],
   "widget_modules": [
