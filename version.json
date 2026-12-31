@@ -1,30 +1,30 @@
 {
   "schema": 2,
   "updated_at": "2026-12-31",
-  "version": "0.10.75",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.75/pet-xp-v0.10.75-gon.zip",
-  "sha256": "7397e3627cddb7faa0dbf51f718a8ac7abe2006148ab269ca9cacc7909143d1b",
-  "size": 23416910,
+  "version": "0.10.76",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.76/pet-xp-v0.10.76-gon.zip",
+  "sha256": "dbe7942b18e74552c20594534aab686abfb61f3e9c09427d2bf3b3883d944fdb",
+  "size": 23705350,
   "notes": [
+    "Widget Dê Tết 2027 Đinh Mùi: dê con áo dài ôm lì xì, mai–đào, đèn lồng, đỏ sơn mài–vàng; module zip riêng, Tự động ưu tiên dịp Tết Đinh Mùi",
     "Tay kéo resize widget gọn tinh tế: chỉ 3 vạch nhỏ mờ ở góc, không viên to che widget; vùng kéo vẫn rộng dễ bắt",
     "Nút Lưu cài đặt widget rõ ràng: bấm là áp và lưu mọi thay đổi, kèm dấu Đã lưu",
     "Khôi phục tay kéo góc dưới-phải widget: rõ, dễ kéo, phóng to/thu nhỏ mọi theme kể cả khi ghim",
-    "Sửa font tiếng Việt widget hồng: đóng gói Baloo 2 đủ dấu thay Comic Sans MS, hết ô vuông ở lịch/âm lịch/Nhắc việc, rà đủ 11 theme",
-    "Chọn gói module/pet/widget bằng hộp thoại file Windows như trước"
+    "Sửa font tiếng Việt widget hồng: đóng gói Baloo 2 đủ dấu thay Comic Sans MS, hết ô vuông ở lịch/âm lịch/Nhắc việc, rà đủ 11 theme"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.75",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.75/pet-xp-v0.10.75-gon.zip",
-      "sha256": "7397e3627cddb7faa0dbf51f718a8ac7abe2006148ab269ca9cacc7909143d1b",
-      "size": 23416910,
+      "version": "0.10.76",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.76/pet-xp-v0.10.76-gon.zip",
+      "sha256": "dbe7942b18e74552c20594534aab686abfb61f3e9c09427d2bf3b3883d944fdb",
+      "size": 23705350,
       "notes": [
+        "Widget Dê Tết 2027 Đinh Mùi: dê con áo dài ôm lì xì, mai–đào, đèn lồng, đỏ sơn mài–vàng; module zip riêng, Tự động ưu tiên dịp Tết Đinh Mùi",
         "Tay kéo resize widget gọn tinh tế: chỉ 3 vạch nhỏ mờ ở góc, không viên to che widget; vùng kéo vẫn rộng dễ bắt",
         "Nút Lưu cài đặt widget rõ ràng: bấm là áp và lưu mọi thay đổi, kèm dấu Đã lưu",
         "Khôi phục tay kéo góc dưới-phải widget: rõ, dễ kéo, phóng to/thu nhỏ mọi theme kể cả khi ghim",
-        "Sửa font tiếng Việt widget hồng: đóng gói Baloo 2 đủ dấu thay Comic Sans MS, hết ô vuông ở lịch/âm lịch/Nhắc việc, rà đủ 11 theme",
-        "Chọn gói module/pet/widget bằng hộp thoại file Windows như trước"
+        "Sửa font tiếng Việt widget hồng: đóng gói Baloo 2 đủ dấu thay Comic Sans MS, hết ô vuông ở lịch/âm lịch/Nhắc việc, rà đủ 11 theme"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
@@ -303,6 +303,17 @@
       "requires_app": "0.10.69",
       "base_theme": "Đêm Navy",
       "notes": "Module widget theme, thêm qua Quản lý widget → Thêm widget từ file zip"
+    },
+    {
+      "id": "widget-goat-tet-2027",
+      "name": "Dê Tết 2027",
+      "version": 1,
+      "url": "https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-goat-tet-2027-module.zip",
+      "sha256": "11a1e897cca66438ff67abab4bb0a9ba191d25ee136f48e8890d02be6c45f5bd",
+      "size": 27054,
+      "requires_app": "0.10.76",
+      "base_theme": "Dê Tết 2027",
+      "notes": "Widget Dê Tết 2027 Đinh Mùi, thêm qua Quản lý widget → Thêm widget từ file zip"
     }
   ]
 }
