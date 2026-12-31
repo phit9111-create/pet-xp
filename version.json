@@ -181,16 +181,6 @@
       "size": 5453954,
       "requires_app": "0.10.70",
       "notes": "Mai – Đào Tết 3.0.0, thiệp Tết hiện đại đỏ–vàng pháo hoa mai đào, đếm ngược giao thừa, lì xì mùng 1–3"
-    },
-    {
-      "id": "tet-dao-tree",
-      "name": "Cây đào Tết",
-      "version": 2,
-      "url": "https://github.com/phit9111-create/pet-xp/releases/download/modules/tet-dao-module.zip",
-      "sha256": "21378ac08bfd68fc4556686503f52a23c0d724ba08a1720944a3685451f09017",
-      "size": 3802730,
-      "requires_app": "0.10.70",
-      "notes": "Cây đào Tết 2.0.0, thiệp Tết hiện đại đỏ–vàng pháo hoa mai đào, đếm ngược giao thừa, lì xì mùng 1–3"
     }
   ],
   "widget_modules": [
