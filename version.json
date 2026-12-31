@@ -1,22 +1,22 @@
 {
   "schema": 2,
-  "updated_at": "2026-12-25",
-  "version": "0.10.69",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.69/pet-xp-v0.10.69-gon.zip",
-  "sha256": "2f223f42e1bb63d33268b394a22b5debd6a49ffa0ca6f93390ef6dd658b975c2",
-  "size": 23343695,
+  "updated_at": "2026-12-31",
+  "version": "0.10.70",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.70/pet-xp-v0.10.70-gon.zip",
+  "sha256": "d62ccc6efb4f9b6909559f8bae1e9977ccfdb427b4d1cda425f44c6473cdd125",
+  "size": 23329979,
   "notes": [
-    "Một widget duy nhất; hồng Dễ thương tích hợp sẵn, 10 theme còn lại là zip module tải thêm, xóa module không hỏi xác nhận"
+    "Module Tết cây mai: đếm ngược giao thừa theo lịch âm, lì xì mỗi giờ mùng 1–3 mở thiệp chúc Tết"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.69",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.69/pet-xp-v0.10.69-gon.zip",
-      "sha256": "2f223f42e1bb63d33268b394a22b5debd6a49ffa0ca6f93390ef6dd658b975c2",
-      "size": 23343695,
+      "version": "0.10.70",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.70/pet-xp-v0.10.70-gon.zip",
+      "sha256": "d62ccc6efb4f9b6909559f8bae1e9977ccfdb427b4d1cda425f44c6473cdd125",
+      "size": 23329979,
       "notes": [
-        "Một widget duy nhất; hồng Dễ thương tích hợp sẵn, 10 theme còn lại là zip module tải thêm, xóa module không hỏi xác nhận"
+        "Module Tết cây mai: đếm ngược giao thừa theo lịch âm, lì xì mỗi giờ mùng 1–3 mở thiệp chúc Tết"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
@@ -153,6 +153,16 @@
       "size": 6163075,
       "requires_app": "0.10.45",
       "notes": "Cây thông Noel 1.5.0, hộp quà mỗi giờ đêm 24/12"
+    },
+    {
+      "id": "tet-mai-tree",
+      "name": "Cây mai Tết",
+      "version": 1,
+      "url": "https://github.com/phit9111-create/pet-xp/releases/download/modules/tet-mai-module.zip",
+      "sha256": "2a163af3ef55443a8c67d3d64d610f764c8067a3c47dd2da9093bdf006ed47e6",
+      "size": 2352282,
+      "requires_app": "0.10.70",
+      "notes": "Cây mai Tết 1.0.0, đếm ngược giao thừa, lì xì mỗi giờ mùng 1–3"
     }
   ],
   "widget_modules": [
