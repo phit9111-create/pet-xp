@@ -163,6 +163,26 @@
       "size": 2684245,
       "requires_app": "0.10.70",
       "notes": "Cây mai Tết 2.0.0 (cây GPT), đếm ngược giao thừa, lì xì mỗi giờ mùng 1–3"
+    },
+    {
+      "id": "tet-mai-dao",
+      "name": "Mai – Đào Tết",
+      "version": 2,
+      "url": "https://github.com/phit9111-create/pet-xp/releases/download/modules/tet-mai-dao-module.zip",
+      "sha256": "d8a5b8e3564ce30a7e989d9bab3edd44ad5bd1e18d0ccd0f90ac535f46509272",
+      "size": 4330082,
+      "requires_app": "0.10.70",
+      "notes": "Mai – Đào Tết 2.0.0 (ảnh GPT mai vàng + đào hồng chung prop), đếm ngược giao thừa, lì xì mùng 1–3"
+    },
+    {
+      "id": "tet-dao-tree",
+      "name": "Cây đào Tết",
+      "version": 1,
+      "url": "https://github.com/phit9111-create/pet-xp/releases/download/modules/tet-dao-module.zip",
+      "sha256": "5247f6469e00a6e96ba1cae05863d2c63ec5923d7829685189503a1c76b52902",
+      "size": 2467180,
+      "requires_app": "0.10.70",
+      "notes": "Cây đào hồng riêng, đếm ngược giao thừa, lì xì mùng 1–3"
     }
   ],
   "widget_modules": [
