@@ -1,4 +1,4 @@
-db78d337a0a6b466597b87542487500cb7b208335c73a6f52b8bba72c1080d13  pet-xp-v0.10.72-gon.zip
+08d165bf8d007b72fb2fd63fa3c65c8d0c43cc367c8dbfd0fecf605d3a87fee3  pet-xp-v0.10.74-gon.zip
 3b2d00da1a63b929ad79e09dfc6d4a9e1b50d3258a182cdc0e03ed0c8b0606f6  widget-neon-module.zip
 cc835df98d41c8eaa7160200bb5eb2109b6ae810aa30b9ada6a926cf60966446  widget-graffiti-module.zip
 6e3370dab9e069977bfdba321b410fa93325f24862e029327132fbae4edb77ad  widget-rain-module.zip
