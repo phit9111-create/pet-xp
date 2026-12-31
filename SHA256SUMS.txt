@@ -1,4 +1,4 @@
-7397e3627cddb7faa0dbf51f718a8ac7abe2006148ab269ca9cacc7909143d1b  pet-xp-v0.10.75-gon.zip
+dbe7942b18e74552c20594534aab686abfb61f3e9c09427d2bf3b3883d944fdb  pet-xp-v0.10.76-gon.zip
 3b2d00da1a63b929ad79e09dfc6d4a9e1b50d3258a182cdc0e03ed0c8b0606f6  widget-neon-module.zip
 cc835df98d41c8eaa7160200bb5eb2109b6ae810aa30b9ada6a926cf60966446  widget-graffiti-module.zip
 6e3370dab9e069977bfdba321b410fa93325f24862e029327132fbae4edb77ad  widget-rain-module.zip
@@ -9,6 +9,7 @@ ce381c8ca4b6d810df755bfc3fd973c2dfc1a9731dc529504b0bde35acf5011b  widget-christm
 1dc2bda20aecab477f914aab84ab8048edf62ea4502f27aaf836fcf961d10347  widget-summer-module.zip
 2e00065571706c0ab51e2c97da3c2634e8b23599e16afbaea6d427709de81449  widget-autumn-module.zip
 833f246b316663cd3a906d1f98f2724ac8a4fa1a65a77a46b6f119dac774b053  widget-navy-module.zip
+11a1e897cca66438ff67abab4bb0a9ba191d25ee136f48e8890d02be6c45f5bd  widget-goat-tet-2027-module.zip
 756cd7172a9b0cdf009eb8a37d8f554f3e72286d1aa2a0caaf6f318c31827ff5  tet-mai-module.zip
 c70de1217fd655877160f541595c8dc87dcac95d6848348485c4a8dd052c7cd5  tet-mai-dao-module.zip
 21378ac08bfd68fc4556686503f52a23c0d724ba08a1720944a3685451f09017  tet-dao-module.zip
