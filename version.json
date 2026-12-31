@@ -1,22 +1,26 @@
 {
   "schema": 2,
   "updated_at": "2026-12-31",
-  "version": "0.10.70",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.70/pet-xp-v0.10.70-gon.zip",
-  "sha256": "d62ccc6efb4f9b6909559f8bae1e9977ccfdb427b4d1cda425f44c6473cdd125",
-  "size": 23329979,
+  "version": "0.10.72",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.72/pet-xp-v0.10.72-gon.zip",
+  "sha256": "db78d337a0a6b466597b87542487500cb7b208335c73a6f52b8bba72c1080d13",
+  "size": 23412687,
   "notes": [
-    "Module Tết cây mai: đếm ngược giao thừa theo lịch âm, lì xì mỗi giờ mùng 1–3 mở thiệp chúc Tết"
+    "Sửa font tiếng Việt widget hồng: đóng gói Baloo 2 đủ dấu thay Comic Sans MS, hết ô vuông ở lịch/âm lịch/Nhắc việc, rà đủ 11 theme",
+    "Chọn gói module/pet/widget bằng hộp thoại file Windows như trước",
+    "Khung thoại lần đầu theo widget; chọn mẫu riêng thì lưu và dùng mẫu đó"
   ],
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.70",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.70/pet-xp-v0.10.70-gon.zip",
-      "sha256": "d62ccc6efb4f9b6909559f8bae1e9977ccfdb427b4d1cda425f44c6473cdd125",
-      "size": 23329979,
+      "version": "0.10.72",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.72/pet-xp-v0.10.72-gon.zip",
+      "sha256": "db78d337a0a6b466597b87542487500cb7b208335c73a6f52b8bba72c1080d13",
+      "size": 23412687,
       "notes": [
-        "Module Tết cây mai: đếm ngược giao thừa theo lịch âm, lì xì mỗi giờ mùng 1–3 mở thiệp chúc Tết"
+        "Sửa font tiếng Việt widget hồng: đóng gói Baloo 2 đủ dấu thay Comic Sans MS, hết ô vuông ở lịch/âm lịch/Nhắc việc, rà đủ 11 theme",
+        "Chọn gói module/pet/widget bằng hộp thoại file Windows như trước",
+        "Khung thoại lần đầu theo widget; chọn mẫu riêng thì lưu và dùng mẫu đó"
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
