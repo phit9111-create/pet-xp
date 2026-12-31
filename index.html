@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pet XP — Tải ứng dụng và bộ pet 12 con giáp</title>
-<meta name="description" content="Pet XP v0.10.70: pet desktop 12 con giáp cho Windows, widget hồng tích hợp sẵn, 10 theme module tải thêm — lịch dương/âm, đồng hồ, thời tiết, ghi chú, nhắc việc, theo dõi CPU/RAM/NET/DISK/PIN.">
+<meta name="description" content="Pet XP v0.10.70: pet desktop 12 con giáp cho Windows, widget hồng tích hợp sẵn, 10 theme module tải thêm, module cây mai Tết — lịch dương/âm, đồng hồ, thời tiết, ghi chú, nhắc việc, theo dõi CPU/RAM/NET/DISK/PIN.">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -175,6 +175,70 @@ footer{margin-top:44px;background:linear-gradient(90deg,var(--navy),var(--navy2)
  .mb-menu .dd-ico{flex:none;width:36px;height:36px;display:grid;place-items:center;border-radius:10px;background:#ffe4f0;font-size:19px}
  .mb-menu small{display:block;color:var(--muted);font-weight:500;font-size:12.5px;line-height:1.35;margin-top:1px}
 }
+
+/* ===== Giao diện Tết cây mai ===== */
+:root{--navy:#5c0d10;--navy2:#8e1b16;--pink:#c8102e;--pink2:#e63946;--purple:#b3261e;--ink:#3d1410;--muted:#7a5548;--bg:#fff8ec;--line:#f2d49b}
+body{background:linear-gradient(180deg,#fff6e3,#fffdf6 55%,#fff3d6)}
+header.nav{background:linear-gradient(90deg,#4a080c,#8e1b16 55%,#b3261e);box-shadow:0 4px 24px rgba(92,13,16,.4);border-bottom:3px solid #f2c14e}
+.logo .paw{color:#ffd21f}
+.nav-links a:hover,.dropdown-btn:hover{color:#ffd98a}
+.dropdown-menu{border-color:#f2d49b;box-shadow:0 18px 44px rgba(92,13,16,.3)}
+.nav-links .dropdown-menu a:hover,.nav-links .dropdown-menu a:focus-visible{background:#fff3d6;color:#8e1b16}
+.dropdown-menu .dd-ico{background:#ffe9b8}
+.btn-pink{background:linear-gradient(90deg,#c8102e,#e63946);color:#fff6dc;box-shadow:0 8px 22px rgba(200,16,46,.45);border-color:#f2c14e}
+.tet-ribbon{background:linear-gradient(90deg,#f2c14e,#ffd21f,#f2c14e);color:#5c0d10;text-align:center;font-weight:800;padding:9px 16px;font-size:15px}
+.tet-ribbon a{color:#8e1b16;text-decoration:underline;text-underline-offset:3px}
+.hero{position:relative;background:radial-gradient(900px 480px at 88% 0%,rgba(255,210,31,.5),transparent 60%),radial-gradient(800px 520px at 0% 105%,rgba(242,193,78,.45),transparent 60%),linear-gradient(120deg,#4a080c,#8e1b16 48%,#b3261e 82%,#c8102e)}
+.hero::before{content:"✿  ✿     ✿  ✿     ✿  ✿";position:absolute;top:14px;left:0;right:0;text-align:center;color:rgba(255,210,31,.55);font-size:20px;letter-spacing:26px;pointer-events:none}
+.hero-in{position:relative;z-index:1}
+.hero h1{color:#fff6dc;text-shadow:0 3px 0 rgba(74,8,12,.45)}
+.hero h1 .spark{color:#ffd21f}
+.hero .sub{color:#ffd98a}
+.hero .desc{color:#ffeecb}
+.btn-ghost{border-color:#ffd98a;color:#fff6dc;background:rgba(74,8,12,.3)}
+.win-badge{border-color:#f2c14e;background:rgba(74,8,12,.4);color:#fff6dc}
+.tet-tree{position:absolute;right:-16px;bottom:-4px;width:min(46vw,640px);height:auto;opacity:.95;pointer-events:none;filter:drop-shadow(0 16px 28px rgba(0,0,0,.4));z-index:0}
+.chip{border-color:rgba(255,217,138,.75);background:rgba(74,8,12,.55);color:#fff6dc}
+.chip.hot{background:linear-gradient(90deg,#c8102e,#e8720c);color:#fff6dc}
+.theme-thumb img{border-color:rgba(242,193,78,.8)}
+.theme-thumb figcaption{color:#fff3d6}
+.sec-head h2{color:#8e1b16}
+.sec-head h2 .ico{color:#e8720c}
+.pet-pill{background:linear-gradient(180deg,#fffdf6,#fff3d6);border-color:var(--line);box-shadow:0 4px 14px rgba(179,38,30,.1)}
+.pet-pill:hover{box-shadow:0 10px 24px rgba(179,38,30,.22)}
+.dl-ico{background:#ffe9b8;color:#b3261e}
+.mod-card{border-color:var(--line)}
+.mod-card.c1{background:linear-gradient(180deg,#fff,#ffe9e4)}.mod-card.c2{background:linear-gradient(180deg,#fff,#fff3d6)}
+.mod-card.c3{background:linear-gradient(180deg,#fff,#ffe9b8)}.mod-card.c4{background:linear-gradient(180deg,#fff,#fff6e3)}
+.mod-card.c5{background:linear-gradient(180deg,#fff,#eef7e0)}
+.tree-card{background:linear-gradient(90deg,#8e1b16,#b3261e 60%,#c8102e);border:2px solid #f2c14e}
+.tree-card p{color:#ffeecb}
+.tree-card .btn{background:#ffd21f;color:#5c0d10;border-color:#fff6dc}
+.step{border-color:var(--line)}
+.step.s1{background:linear-gradient(180deg,#fff,#ffe9e4)}.step.s2{background:linear-gradient(180deg,#fff,#fff3d6)}.step.s3{background:linear-gradient(180deg,#fff,#ffe9b8)}
+.step .no{background:#c8102e;color:#fff6dc}
+.step.s2 .no,.step.s3 .no{background:#e8720c}
+.step-arrow{color:#e8720c}
+.guide-head h2{color:#8e1b16}
+.install-card,details.guide-acc{border-color:var(--line)}
+.step-no{background:#c8102e;color:#fff6dc}
+.note-box{background:#fff6e3;border-color:#f2c14e}
+code{background:#fff3d6}
+kbd{background:#5c0d10}
+.toc a{background:#ffe9b8;color:#8e1b16}
+details.guide-acc summary::after{color:#c8102e}
+.acc-body{color:#4d2a20}
+.skill-item{background:#fff6e3}
+footer{background:linear-gradient(90deg,#4a080c,#8e1b16);color:#ffeecb;border-top:3px solid #f2c14e}
+.foot-links a{color:#ffeecb}
+@media(max-width:1100px){.tet-tree{opacity:.42;right:-90px;width:min(62vw,560px)}}
+@media(max-width:700px){
+ .tet-ribbon{font-size:13.5px;padding:8px 12px}
+ .tet-tree{width:82vw;height:auto;opacity:.34;right:-110px;bottom:auto;top:8px}
+ .mobile-bar{background:#fff8ec;box-shadow:0 -6px 24px rgba(92,13,16,.2)}
+ .mobile-bar a.active{background:linear-gradient(90deg,#c8102e,#e8720c);color:#fff6dc}
+ .mobile-bar .mb-menu a:hover,.mobile-bar .mb-menu a:focus-visible{background:#fff3d6;color:#8e1b16}
+}
 </style>
 </head>
 <body>
@@ -185,9 +249,10 @@ footer{margin-top:44px;background:linear-gradient(90deg,var(--navy),var(--navy2)
 </nav>
 <a class="btn btn-pink" href="https://github.com/phit9111-create/pet-xp/releases/download/v0.10.70/pet-xp-v0.10.70-gon.zip" download>⬇ Tải ngay</a>
 </div></header>
+<div class="tet-ribbon">🧧 Chúc mừng năm mới · Module cây mai Tết đã có — <a href="#module">tải về thêm vào Nội dung</a> 🌼</div>
 
 <main>
-<section class="hero" id="trang-chu"><div class="shell hero-in">
+<section class="hero" id="trang-chu"><img class="tet-tree" src="assets/tet-mai-tree.webp" alt="" aria-hidden="true" width="900" height="616" loading="eager" decoding="async"><div class="shell hero-in">
 <div>
 <h1>Pet XP<span class="spark">✦</span></h1>
 <p class="sub">Pet desktop 12 con giáp cho Windows</p>
@@ -285,7 +350,7 @@ footer{margin-top:44px;background:linear-gradient(90deg,var(--navy),var(--navy2)
 <p>Cây thông cạnh pet, đếm ngược tới đêm Noel. Riêng đêm 24/12, mỗi giờ một hộp quà rơi xuống — bấm mở thiệp Giáng sinh toàn màn hình.</p></div>
 <a class="btn" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/christmas-tree-module.zip" download>⬇ Tải module cây thông</a></div>
 <div class="tree-card"><div style="font-size:44px">🧧</div><div>
-<h3>Module cây mai Tết <small>v1.0.0 · 2,4 MB</small></h3>
+<h3>Module cây mai Tết <small>v2.0.0 · 2,7 MB</small></h3>
 <p>Cây mai vàng cạnh pet, đếm ngược tới giao thừa. Mùng 1–3 Tết, mỗi giờ một bao lì xì rơi xuống — bấm mở thiệp chúc Tết.</p></div>
 <a class="btn" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/tet-mai-module.zip" download>⬇ Tải module cây mai</a></div>
 <h3 style="margin:22px 0 10px">🎨 Module widget — 10 theme tải thêm</h3><div class="pet-grid"><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-neon-module.zip" download aria-label="Tải module widget Ngầu đen neon"><img src="assets/theme-neon.webp" alt="Theme widget Ngầu đen neon" loading="lazy" decoding="async"><span class="pet-meta"><strong>Ngầu đen neon</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-graffiti-module.zip" download aria-label="Tải module widget Cá tính graffiti"><img src="assets/theme-graffiti.webp" alt="Theme widget Cá tính graffiti" loading="lazy" decoding="async"><span class="pet-meta"><strong>Cá tính graffiti</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-rain-module.zip" download aria-label="Tải module widget Mưa xanh"><img src="assets/theme-rain.webp" alt="Theme widget Mưa xanh" loading="lazy" decoding="async"><span class="pet-meta"><strong>Mưa xanh</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-christmas-module.zip" download aria-label="Tải module widget Tuyết Noel"><img src="assets/theme-christmas.webp" alt="Theme widget Tuyết Noel" loading="lazy" decoding="async"><span class="pet-meta"><strong>Tuyết Noel</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-tet-module.zip" download aria-label="Tải module widget Tết"><img src="assets/theme-tet.webp" alt="Theme widget Tết" loading="lazy" decoding="async"><span class="pet-meta"><strong>Tết</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-computer-module.zip" download aria-label="Tải module widget Máy tính"><img src="assets/theme-petos.webp" alt="Theme widget Máy tính" loading="lazy" decoding="async"><span class="pet-meta"><strong>Máy tính</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-spring-module.zip" download aria-label="Tải module widget Mùa xuân hoa"><img src="assets/theme-spring.webp" alt="Theme widget Mùa xuân hoa" loading="lazy" decoding="async"><span class="pet-meta"><strong>Mùa xuân hoa</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-summer-module.zip" download aria-label="Tải module widget Mùa hè biển"><img src="assets/theme-summer.webp" alt="Theme widget Mùa hè biển" loading="lazy" decoding="async"><span class="pet-meta"><strong>Mùa hè biển</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-autumn-module.zip" download aria-label="Tải module widget Mùa thu lá vàng"><img src="assets/theme-autumn.webp" alt="Theme widget Mùa thu lá vàng" loading="lazy" decoding="async"><span class="pet-meta"><strong>Mùa thu lá vàng</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a><a class="pet-pill" href="https://github.com/phit9111-create/pet-xp/releases/download/modules/widget-navy-module.zip" download aria-label="Tải module widget Đêm Navy"><img src="assets/theme-navy.webp" alt="Theme widget Đêm Navy" loading="lazy" decoding="async"><span class="pet-meta"><strong>Đêm Navy</strong><small>Module widget · v1 · zip</small></span><span class="dl-ico" aria-hidden="true">⬇</span></a></div><p class="note-line">♥ <strong>Dễ thương hồng</strong> đã tích hợp sẵn, không cần tải. Thêm module xong chọn trong Quản lý widget; xóa module ngay không hỏi xác nhận, widget hồng luôn được giữ.</p>
