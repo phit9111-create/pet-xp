@@ -1,20 +1,20 @@
 {
   "schema": 2,
   "updated_at": "2027-01-02",
-  "version": "0.10.86",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.86/pet-xp-v0.10.86-gon.zip",
-  "sha256": "5f7085abc84bcaa05b4b34d5007370aaf94cde27462a3ee90f0de59782005aac",
-  "size": 24746205,
-  "notes": "Chữ chân lịch tháng to hơn: dòng ngày và giờ lành (giờ hoàng đạo) rõ hơn, tự vừa khung không tràn ở mọi theme và ngôn ngữ.",
+  "version": "0.10.87",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.87/pet-xp-v0.10.87-gon.zip",
+  "sha256": "742c15f890c83b9bf4082657da7fc1632297fb2fbcd8009b5e79976f0de13aa8",
+  "size": 24800015,
+  "notes": "Sửa gõ tiếng Việt trong khung chat: chữ đối lập nền ở mọi theme (hết chữ trắng trên nền kem Tết/Dê), font Việt an toàn, gõ không tự thoát/mất focus khung chat.",
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.86",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.86/pet-xp-v0.10.86-gon.zip",
-      "sha256": "5f7085abc84bcaa05b4b34d5007370aaf94cde27462a3ee90f0de59782005aac",
-      "size": 24746205,
+      "version": "0.10.87",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.87/pet-xp-v0.10.87-gon.zip",
+      "sha256": "742c15f890c83b9bf4082657da7fc1632297fb2fbcd8009b5e79976f0de13aa8",
+      "size": 24800015,
       "notes": [
-        "Chữ chân lịch tháng to hơn: dòng ngày và giờ lành (giờ hoàng đạo) rõ hơn, tự vừa khung không tràn ở mọi theme và ngôn ngữ."
+        "Sửa gõ tiếng Việt trong khung chat: chữ đối lập nền ở mọi theme (hết chữ trắng trên nền kem Tết/Dê), font Việt an toàn, gõ không tự thoát/mất focus khung chat."
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
