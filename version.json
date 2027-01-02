@@ -1,24 +1,20 @@
 {
   "schema": 2,
   "updated_at": "2027-01-02",
-  "version": "0.10.81",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.81/pet-xp-v0.10.81-gon.zip",
-  "sha256": "126da00846b8aab39ddc80ad68e4d8ed79eee871f011714e8b13d507aac3a257",
-  "size": 24738377,
-  "notes": "Ngôn ngữ toàn diện: câu thoại pet 12 con giáp/module, widget 12 theme, lịch tháng, thời tiết, ghi chú/nhắc việc, Google Calendar và chat/AI theo ngôn ngữ Cài đặt English/Tiếng Việt/中文; chỉ giọng nói giữ tiếng Việt.",
+  "version": "0.10.84",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.84/pet-xp-v0.10.84-gon.zip",
+  "sha256": "09a94288a4e8afa533b04c36d97a9af0b8c057ae45eef23e05558a6fa9f6197c",
+  "size": 24742693,
+  "notes": "Gom gọn từng tab Cài đặt: Thú cưng, Khung thoại, Kết nối AI và Widget & Lịch đều hiện đủ nút/điều khiển trong một màn hình, bỏ hẳn thanh cuộn.",
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.81",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.81/pet-xp-v0.10.81-gon.zip",
-      "sha256": "126da00846b8aab39ddc80ad68e4d8ed79eee871f011714e8b13d507aac3a257",
-      "size": 24738377,
+      "version": "0.10.84",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.84/pet-xp-v0.10.84-gon.zip",
+      "sha256": "09a94288a4e8afa533b04c36d97a9af0b8c057ae45eef23e05558a6fa9f6197c",
+      "size": 24742693,
       "notes": [
-        "Ngôn ngữ toàn diện: câu thoại pet 12 con giáp/module, widget 12 theme, lịch tháng, thời tiết, ghi chú/nhắc việc, Google Calendar và chat/AI theo ngôn ngữ Cài đặt English/Tiếng Việt/中文; chỉ giọng nói giữ tiếng Việt.",
-        "Khung thoại đúng tỉ lệ gốc: 4 khung lung linh không còn bị ép bẹp/cắt chữ, preview và khung thật dùng chung layout, chữ dài khung phóng đều.",
-        "Khung thoại lung linh: Noel lấp lánh, Pha lê cực quang, Hoàng gia vàng, Sakura mộng mơ, Cầu vồng kẹo, Biển ngọc trai, Vũ trụ ngân hà, Tết mai đào vàng",
-        "Mai Đào Khai Xuân: bấm cây mai–đào 10 lần tưới/canh nụ nở dần, đèn lồng, lì xì, cánh hoa, điểm xuân, pháo hoa giao thừa nhẹ; đếm ngược, lì xì mùng 1–3",
-        "Khung thoại gọn hai cột không thanh cuộn, khôi phục mẫu Đám mây/Bo tròn/Kẹo ngọt/Cổ điển XP, chọn mẫu nào lưu mẫu đó"
+        "Gom gọn từng tab Cài đặt: Thú cưng, Khung thoại, Kết nối AI và Widget & Lịch đều hiện đủ nút/điều khiển trong một màn hình, bỏ hẳn thanh cuộn."
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
