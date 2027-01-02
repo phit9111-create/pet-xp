@@ -1,20 +1,20 @@
 {
   "schema": 2,
   "updated_at": "2027-01-02",
-  "version": "0.10.88",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.88/pet-xp-v0.10.88-gon.zip",
-  "sha256": "8951267097e729a0e1851745ce4d673d2d44c8232c87351a98f49a25cbf8fd1c",
-  "size": 24757889,
-  "notes": "Sửa chữ dropdown tiệp màu ở mọi nơi/theme: danh sách xổ xuống, menu, popup, lịch tháng và mọi ô nhập/nút đều tương phản rõ, không còn chữ kem trên nền kem.",
+  "version": "0.10.89",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.89/pet-xp-v0.10.89-gon.zip",
+  "sha256": "596899e650591b97d8beca6b12735ecfc491c81b7ca4754683ab8406199d3937",
+  "size": 25351674,
+  "notes": "Thêm khung thoại Tết lân mai đào từ ảnh GPT, đúng tỉ lệ, nền kem đọc rõ chữ. Mục Cây thông trong Cài đặt thành Nội dung: nội dung đang hiện ngoài màn hình là nội dung được chỉnh to/nhỏ, chọn nội dung khác để bật/tắt và chỉnh đúng nội dung đó.",
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.88",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.88/pet-xp-v0.10.88-gon.zip",
-      "sha256": "8951267097e729a0e1851745ce4d673d2d44c8232c87351a98f49a25cbf8fd1c",
-      "size": 24757889,
+      "version": "0.10.89",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.89/pet-xp-v0.10.89-gon.zip",
+      "sha256": "596899e650591b97d8beca6b12735ecfc491c81b7ca4754683ab8406199d3937",
+      "size": 25351674,
       "notes": [
-        "Sửa chữ dropdown tiệp màu ở mọi nơi/theme: danh sách xổ xuống, menu, popup, lịch tháng và mọi ô nhập/nút đều tương phản rõ, không còn chữ kem trên nền kem."
+        "Thêm khung thoại Tết lân mai đào từ ảnh GPT, đúng tỉ lệ, nền kem đọc rõ chữ. Mục Cây thông trong Cài đặt thành Nội dung: nội dung đang hiện ngoài màn hình là nội dung được chỉnh to/nhỏ, chọn nội dung khác để bật/tắt và chỉnh đúng nội dung đó."
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
