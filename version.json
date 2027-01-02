@@ -1,20 +1,20 @@
 {
   "schema": 2,
   "updated_at": "2027-01-02",
-  "version": "0.10.84",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.84/pet-xp-v0.10.84-gon.zip",
-  "sha256": "09a94288a4e8afa533b04c36d97a9af0b8c057ae45eef23e05558a6fa9f6197c",
-  "size": 24742693,
-  "notes": "Gom gọn từng tab Cài đặt: Thú cưng, Khung thoại, Kết nối AI và Widget & Lịch đều hiện đủ nút/điều khiển trong một màn hình, bỏ hẳn thanh cuộn.",
+  "version": "0.10.85",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.85/pet-xp-v0.10.85-gon.zip",
+  "sha256": "8dd395da4565053ac573730fe5435e1122c243c9e42e28aecbe1fa922100a6b5",
+  "size": 24744884,
+  "notes": "Lịch tháng mọi theme thêm giờ hoàng đạo (giờ lành xuất hành) theo can chi ngày ở chân lịch, kèm ngày dương/âm và can chi hôm nay.",
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.84",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.84/pet-xp-v0.10.84-gon.zip",
-      "sha256": "09a94288a4e8afa533b04c36d97a9af0b8c057ae45eef23e05558a6fa9f6197c",
-      "size": 24742693,
+      "version": "0.10.85",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.85/pet-xp-v0.10.85-gon.zip",
+      "sha256": "8dd395da4565053ac573730fe5435e1122c243c9e42e28aecbe1fa922100a6b5",
+      "size": 24744884,
       "notes": [
-        "Gom gọn từng tab Cài đặt: Thú cưng, Khung thoại, Kết nối AI và Widget & Lịch đều hiện đủ nút/điều khiển trong một màn hình, bỏ hẳn thanh cuộn."
+        "Lịch tháng mọi theme thêm giờ hoàng đạo (giờ lành xuất hành) theo can chi ngày ở chân lịch, kèm ngày dương/âm và can chi hôm nay."
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
