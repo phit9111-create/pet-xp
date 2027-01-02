@@ -1,20 +1,20 @@
 {
   "schema": 2,
   "updated_at": "2027-01-02",
-  "version": "0.10.89",
-  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.89/pet-xp-v0.10.89-gon.zip",
-  "sha256": "596899e650591b97d8beca6b12735ecfc491c81b7ca4754683ab8406199d3937",
-  "size": 25351674,
-  "notes": "Thêm khung thoại Tết lân mai đào từ ảnh GPT, đúng tỉ lệ, nền kem đọc rõ chữ. Mục Cây thông trong Cài đặt thành Nội dung: nội dung đang hiện ngoài màn hình là nội dung được chỉnh to/nhỏ, chọn nội dung khác để bật/tắt và chỉnh đúng nội dung đó.",
+  "version": "0.10.90",
+  "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.90/pet-xp-v0.10.90-gon.zip",
+  "sha256": "717f46f6f3b8acb55176c8088ea441caa1f6cf6ae932b72c3af2e75b1b9b6b9e",
+  "size": 25355155,
+  "notes": "Kéo thanh Kích thước Nội dung thì nội dung thật ngoài màn hình lớn/nhỏ trực tiếp, bấm Lưu cài đặt mới ghi nhớ cho lần mở sau (Hủy/đóng không lưu thì trả về kích thước đã lưu). Bỏ nút × thừa trong Cài đặt. Rà code thừa và tối ưu hiệu năng/tài nguyên: cache ảnh nội dung và frame pet trùng, không ghi SQLite từng nấc slider, mascot widget cache, trace giới hạn.",
   "page_url": "https://phit9111-create.github.io/pet-xp/",
   "apps": {
     "windows": {
-      "version": "0.10.89",
-      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.89/pet-xp-v0.10.89-gon.zip",
-      "sha256": "596899e650591b97d8beca6b12735ecfc491c81b7ca4754683ab8406199d3937",
-      "size": 25351674,
+      "version": "0.10.90",
+      "zip_url": "https://github.com/phit9111-create/pet-xp/releases/download/v0.10.90/pet-xp-v0.10.90-gon.zip",
+      "sha256": "717f46f6f3b8acb55176c8088ea441caa1f6cf6ae932b72c3af2e75b1b9b6b9e",
+      "size": 25355155,
       "notes": [
-        "Thêm khung thoại Tết lân mai đào từ ảnh GPT, đúng tỉ lệ, nền kem đọc rõ chữ. Mục Cây thông trong Cài đặt thành Nội dung: nội dung đang hiện ngoài màn hình là nội dung được chỉnh to/nhỏ, chọn nội dung khác để bật/tắt và chỉnh đúng nội dung đó."
+        "Kéo thanh Kích thước Nội dung thì nội dung thật ngoài màn hình lớn/nhỏ trực tiếp, bấm Lưu cài đặt mới ghi nhớ cho lần mở sau (Hủy/đóng không lưu thì trả về kích thước đã lưu). Bỏ nút × thừa trong Cài đặt. Rà code thừa và tối ưu hiệu năng/tài nguyên: cache ảnh nội dung và frame pet trùng, không ghi SQLite từng nấc slider, mascot widget cache, trace giới hạn."
       ],
       "page_url": "https://phit9111-create.github.io/pet-xp/"
     }
